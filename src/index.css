@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+:root {
+  --brand: #4f46e5;
+  --accent: #06b6d4;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background-image: linear-gradient(180deg, rgba(99,102,241,0.03), rgba(255,255,255,0));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Focus outlines */
+:focus {
+  outline: 3px solid rgba(99,102,241,0.12);
+  outline-offset: 2px;
+}
+
+/* Buttons */
+.btn {
+  @apply inline-flex items-center justify-center rounded-md px-5 py-3 font-semibold transition-shadow duration-200;
+}
+
+/* Soft card */
+.card {
+  @apply bg-white shadow-sm border border-slate-100 rounded-lg p-6;
+}
